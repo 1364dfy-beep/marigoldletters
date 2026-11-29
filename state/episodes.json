@@ -539,24 +539,20 @@
       "summary": "A first-person micro-story about healing after heartbreak, moving from the obsessive saving of old voicemails to the quiet, earned peace of a Tuesday morning without waiting.",
       "template": "story",
       "theme": "healing after heartbreak"
+    },
+    {
+      "num": 55,
+      "date": "2026-11-29",
+      "arc_title": "friendship and loyalty",
+      "part": 1,
+      "title": "Dear You Who Realized You Were the One Who Always Crossed the Bridge",
+      "summary": "An emotional second-person letter addressing the quiet realization of one-sided friendships and the transition toward demanding true, reciprocal loyalty. Anchored by the quote: Real loyalty does not leave you standing alone in the rain while you keep everyone else dry.",
+      "template": "letter",
+      "theme": "friendship and loyalty"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "pale pink clouds",
-      "sheer curtains window light",
-      "pale peonies",
-      "dew on grass",
-      "fern forest sunlight",
-      "olive grove sunlight",
-      "sunlit forest path",
-      "pink peony close up",
-      "orange flowers sunlight",
-      "golden wheat field",
-      "amber leaves backlit",
-      "cosmos flowers sunset"
-    ],
     [
       "calm shoreline morning",
       "still pond reflection",
@@ -675,6 +671,19 @@
       "sunrise over mountains",
       "lavender field sunset",
       "sparkling sunlit water"
+    ],
+    [
+      "layered clouds soft light",
+      "bare branches soft sunrise",
+      "pale sky at dawn",
+      "dried grass soft light",
+      "sunflower field",
+      "lush green valley",
+      "pink magnolia tree",
+      "tulip field",
+      "sunflower close up",
+      "golden reeds lake",
+      "glowing sunset beach"
     ]
   ]
 }
