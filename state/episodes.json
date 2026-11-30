@@ -549,23 +549,20 @@
       "summary": "An emotional second-person letter addressing the quiet realization of one-sided friendships and the transition toward demanding true, reciprocal loyalty. Anchored by the quote: Real loyalty does not leave you standing alone in the rain while you keep everyone else dry.",
       "template": "letter",
       "theme": "friendship and loyalty"
+    },
+    {
+      "num": 56,
+      "date": "2026-11-30",
+      "arc_title": "ambition and purpose (professional growth, said warmly)",
+      "part": 1,
+      "title": "Four Quiet Signs You Are Building a Career With Real Soul",
+      "summary": "An episode in the 'signs' format outlining four gentle shifts in ambition and professional life, moving away from burnout culture toward sustainable craft and deep purpose. Hooked by redefining what professional success means, and anchored by the quote that real ambition is an offering of care.",
+      "template": "signs",
+      "theme": "ambition and purpose (professional growth, said warmly)"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "calm shoreline morning",
-      "still pond reflection",
-      "frosted leaves sunrise",
-      "light mist forest sunbeams",
-      "ocean waves sunlit",
-      "steaming tea cup morning sun",
-      "butterfly on flower",
-      "rolling green hills",
-      "golden hour meadow",
-      "sunset over ocean",
-      "yellow wildflowers"
-    ],
     [
       "lavender field haze",
       "soft fog over hills",
@@ -684,6 +681,16 @@
       "sunflower close up",
       "golden reeds lake",
       "glowing sunset beach"
+    ],
+    [
+      "gentle morning haze valley",
+      "calm shoreline morning",
+      "pale peonies",
+      "folded blanket window light",
+      "fern forest sunlight",
+      "cherry blossom branch",
+      "orange sky sunset clouds",
+      "sunset over ocean"
     ]
   ]
 }
