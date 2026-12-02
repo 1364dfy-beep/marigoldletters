@@ -559,23 +559,20 @@
       "summary": "An episode in the 'signs' format outlining four gentle shifts in ambition and professional life, moving away from burnout culture toward sustainable craft and deep purpose. Hooked by redefining what professional success means, and anchored by the quote that real ambition is an offering of care.",
       "template": "signs",
       "theme": "ambition and purpose (professional growth, said warmly)"
+    },
+    {
+      "num": 57,
+      "date": "2026-12-02",
+      "arc_title": "self-worth and self-love",
+      "part": 1,
+      "title": "Dear You Who Apologizes for Taking Up Space",
+      "summary": "An emotional second-person letter addressing the habit of shrinking and apologizing for existing, moving toward the realization that one's presence is a natural right. Anchored by the insight that your presence is not a disruption, but simply part of the morning.",
+      "template": "letter",
+      "theme": "self-worth and self-love"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "lavender field haze",
-      "soft fog over hills",
-      "pale sky at dawn",
-      "quiet misty lake",
-      "palm leaves sunlight",
-      "calm lake morning",
-      "rose garden morning",
-      "mountain lake sunrise",
-      "lemon tree sunlight",
-      "honey colored light field",
-      "orange sky sunset clouds"
-    ],
     [
       "morning mist over field",
       "seashells on sand morning",
@@ -691,6 +688,19 @@
       "cherry blossom branch",
       "orange sky sunset clouds",
       "sunset over ocean"
+    ],
+    [
+      "soft fog over hills",
+      "dandelion seeds soft light",
+      "soft pink magnolia",
+      "white hydrangea flowers",
+      "butterfly on flower",
+      "rose garden morning",
+      "autumn leaves sunlight",
+      "wildflower meadow",
+      "golden clouds sunrise",
+      "amber leaves backlit",
+      "lemon tree sunlight"
     ]
   ]
 }
