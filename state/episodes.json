@@ -569,22 +569,20 @@
       "summary": "An emotional second-person letter addressing the habit of shrinking and apologizing for existing, moving toward the realization that one's presence is a natural right. Anchored by the insight that your presence is not a disruption, but simply part of the morning.",
       "template": "letter",
       "theme": "self-worth and self-love"
+    },
+    {
+      "num": 58,
+      "date": "2026-12-03",
+      "arc_title": "gratitude and slowing down",
+      "part": 1,
+      "title": "Quiet Truths About Slowing Down",
+      "summary": "An episode of warm hard truths about the trap of constant hurry and the art of true presence, anchored by the insight that hurry is a thief that steals the present.",
+      "template": "truths",
+      "theme": "gratitude and slowing down"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "morning mist over field",
-      "seashells on sand morning",
-      "dandelion seeds soft light",
-      "soft sand dunes light",
-      "lush green valley",
-      "autumn leaves sunlight",
-      "pink magnolia tree",
-      "golden clouds sunrise",
-      "golden hills sunset",
-      "lavender field sunset"
-    ],
     [
       "bare branches soft sunrise",
       "white daisies meadow",
@@ -701,6 +699,19 @@
       "golden clouds sunrise",
       "amber leaves backlit",
       "lemon tree sunlight"
+    ],
+    [
+      "wheat stalks soft focus",
+      "quiet beach at dawn",
+      "pale pink clouds",
+      "light mist forest sunbeams",
+      "vineyard rows sunlight",
+      "olive grove sunlight",
+      "steaming tea cup morning sun",
+      "coastal cliffs sunlight",
+      "yellow wildflowers",
+      "sunrise lake reflection",
+      "sunrise over mountains"
     ]
   ]
 }
