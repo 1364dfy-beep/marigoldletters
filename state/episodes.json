@@ -579,24 +579,20 @@
       "summary": "An episode of warm hard truths about the trap of constant hurry and the art of true presence, anchored by the insight that hurry is a thief that steals the present.",
       "template": "truths",
       "theme": "gratitude and slowing down"
+    },
+    {
+      "num": 59,
+      "date": "2026-12-04",
+      "arc_title": "what real, steady love looks like",
+      "part": 1,
+      "title": "Dear You Who Thinks Love Has to Be Loud",
+      "summary": "An emotional letter addressing the transition from chaotic, anxious attachment to safe, steady love. Hooked by mistaking quiet days for goodbyes, and anchored by the insight that real steady love is a place you finally exhale instead of holding your breath.",
+      "template": "letter",
+      "theme": "what real, steady love looks like"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "bare branches soft sunrise",
-      "white daisies meadow",
-      "white wildflowers soft light",
-      "wheat stalks soft focus",
-      "bird on branch sunrise",
-      "fern forest sunlight",
-      "wildflower meadow",
-      "coastal cliffs sunlight",
-      "sunset behind palm leaves",
-      "hay bales golden hour",
-      "sunrise over mountains",
-      "golden autumn trees"
-    ],
     [
       "white hydrangea flowers",
       "frosted leaves sunrise",
@@ -712,6 +708,20 @@
       "yellow wildflowers",
       "sunrise lake reflection",
       "sunrise over mountains"
+    ],
+    [
+      "cotton grass field",
+      "pale sky at dawn",
+      "dried grass soft light",
+      "white feather soft light",
+      "sunlit forest path",
+      "stone path garden sunlight",
+      "tulip field",
+      "daffodils field",
+      "glowing sunset beach",
+      "sunlit dandelion",
+      "honey colored light field",
+      "cosmos flowers sunset"
     ]
   ]
 }
