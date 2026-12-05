@@ -589,24 +589,20 @@
       "summary": "An emotional letter addressing the transition from chaotic, anxious attachment to safe, steady love. Hooked by mistaking quiet days for goodbyes, and anchored by the insight that real steady love is a place you finally exhale instead of holding your breath.",
       "template": "letter",
       "theme": "what real, steady love looks like"
+    },
+    {
+      "num": 60,
+      "date": "2026-12-05",
+      "arc_title": "kindness and respect in relationships",
+      "part": 1,
+      "title": "The Tuesday He Didn't Raise His Voice",
+      "summary": "A first-person micro-story about unlearning fear in a relationship, moving from walking on eggshells to experiencing the safety of a partner who lowers his voice. Anchored by the insight that real respect means never having to shrink your lungs to share a room.",
+      "template": "story",
+      "theme": "kindness and respect in relationships"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "white hydrangea flowers",
-      "frosted leaves sunrise",
-      "sheer curtains window light",
-      "light mist forest sunbeams",
-      "olive grove sunlight",
-      "green meadow sunlight",
-      "ocean waves sunlit",
-      "daffodils field",
-      "sunflower close up",
-      "tulips golden light",
-      "sparkling sunlit water",
-      "warm sunbeams through trees"
-    ],
     [
       "cotton grass field",
       "layered clouds soft light",
@@ -722,6 +718,19 @@
       "sunlit dandelion",
       "honey colored light field",
       "cosmos flowers sunset"
+    ],
+    [
+      "layered clouds soft light",
+      "calm shoreline morning",
+      "pastel sunrise sky",
+      "frosted leaves sunrise",
+      "lush green valley",
+      "green meadow sunlight",
+      "mountain lake sunrise",
+      "sunflower field",
+      "golden reeds lake",
+      "golden sunlight forest",
+      "sunflower close up"
     ]
   ]
 }
