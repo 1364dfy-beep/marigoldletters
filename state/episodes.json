@@ -599,24 +599,20 @@
       "summary": "A first-person micro-story about unlearning fear in a relationship, moving from walking on eggshells to experiencing the safety of a partner who lowers his voice. Anchored by the insight that real respect means never having to shrink your lungs to share a room.",
       "template": "story",
       "theme": "kindness and respect in relationships"
+    },
+    {
+      "num": 61,
+      "date": "2026-12-06",
+      "arc_title": "integrity and character when nobody is watching",
+      "part": 1,
+      "title": "Dear You Who Kept Your Promise in the Dark",
+      "summary": "Episode 61 is a warm letter addressing the quiet, often unseen cost of maintaining integrity when nobody is watching. Anchored by the insight that character is who you become when the lights are off.",
+      "template": "letter",
+      "theme": "integrity and character when nobody is watching"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "cotton grass field",
-      "layered clouds soft light",
-      "pastel sunrise sky",
-      "lavender field haze",
-      "cherry blossom branch",
-      "pink peony close up",
-      "sunflower field",
-      "folded blanket window light",
-      "honey colored light field",
-      "cosmos flowers sunset",
-      "sunset over ocean",
-      "glowing sunset beach"
-    ],
     [
       "dandelion seeds soft light",
       "soft pink magnolia",
@@ -731,6 +727,19 @@
       "golden reeds lake",
       "golden sunlight forest",
       "sunflower close up"
+    ],
+    [
+      "still pond reflection",
+      "dandelion seeds soft light",
+      "dew on grass",
+      "soft fog over hills",
+      "sunlit leaves",
+      "rolling green hills",
+      "autumn leaves sunlight",
+      "rose garden morning",
+      "warm sunbeams through trees",
+      "amber leaves backlit",
+      "golden wheat field"
     ]
   ]
 }
