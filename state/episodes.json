@@ -609,23 +609,20 @@
       "summary": "Episode 61 is a warm letter addressing the quiet, often unseen cost of maintaining integrity when nobody is watching. Anchored by the insight that character is who you become when the lights are off.",
       "template": "letter",
       "theme": "integrity and character when nobody is watching"
+    },
+    {
+      "num": 62,
+      "date": "2026-12-07",
+      "arc_title": "healing after heartbreak",
+      "part": 1,
+      "title": "Five Quiet Signs Your Heart Is Healing After Heartbreak",
+      "summary": "Episode 62 outlines five quiet, everyday signs that a heart is healing after heartbreak, anchored by the truth that healing is a slow return to the light rather than a loud event.",
+      "template": "signs",
+      "theme": "healing after heartbreak"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "dandelion seeds soft light",
-      "soft pink magnolia",
-      "quiet misty lake",
-      "calm shoreline morning",
-      "autumn leaves sunlight",
-      "butterfly on flower",
-      "palm leaves sunlight",
-      "poppy field",
-      "sunlit dandelion",
-      "lemon tree sunlight",
-      "rainbow over green field"
-    ],
     [
       "quiet beach at dawn",
       "soft fog over hills",
@@ -740,6 +737,20 @@
       "warm sunbeams through trees",
       "amber leaves backlit",
       "golden wheat field"
+    ],
+    [
+      "quiet beach at dawn",
+      "light mist forest sunbeams",
+      "morning mist over field",
+      "bare branches soft sunrise",
+      "poppy field",
+      "ocean waves sunlit",
+      "vineyard rows sunlight",
+      "steaming tea cup morning sun",
+      "sparkling sunlit water",
+      "sunset over ocean",
+      "golden clouds sunrise",
+      "golden hour meadow"
     ]
   ]
 }
