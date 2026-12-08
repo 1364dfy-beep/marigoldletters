@@ -619,24 +619,20 @@
       "summary": "Episode 62 outlines five quiet, everyday signs that a heart is healing after heartbreak, anchored by the truth that healing is a slow return to the light rather than a loud event.",
       "template": "signs",
       "theme": "healing after heartbreak"
+    },
+    {
+      "num": 63,
+      "date": "2026-12-08",
+      "arc_title": "friendship and loyalty",
+      "part": 1,
+      "title": "Dear You Who Wonders If Anyone Would Notice If You Quietly Stepped Back",
+      "summary": "An emotional letter addressing the quiet pain of one-sided friendships and the realization that true loyalty is reciprocal. Anchored by the truth that loyalty is not a road you should have to pave alone while others just ride along.",
+      "template": "letter",
+      "theme": "friendship and loyalty"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "quiet beach at dawn",
-      "soft fog over hills",
-      "morning mist over field",
-      "white daisies meadow",
-      "calm lake morning",
-      "sunlit forest path",
-      "wildflower meadow",
-      "rolling green hills",
-      "golden clouds sunrise",
-      "golden sunlight forest",
-      "amber leaves backlit",
-      "yellow wildflowers"
-    ],
     [
       "wheat stalks soft focus",
       "pale pink clouds",
@@ -751,6 +747,19 @@
       "sunset over ocean",
       "golden clouds sunrise",
       "golden hour meadow"
+    ],
+    [
+      "wheat stalks soft focus",
+      "pale sky at dawn",
+      "dried grass soft light",
+      "soft pink magnolia",
+      "bird on branch sunrise",
+      "butterfly on flower",
+      "olive grove sunlight",
+      "pink peony close up",
+      "lemon tree sunlight",
+      "rainbow over green field",
+      "cosmos flowers sunset"
     ]
   ]
 }
