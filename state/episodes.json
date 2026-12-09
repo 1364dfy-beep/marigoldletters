@@ -629,22 +629,20 @@
       "summary": "An emotional letter addressing the quiet pain of one-sided friendships and the realization that true loyalty is reciprocal. Anchored by the truth that loyalty is not a road you should have to pave alone while others just ride along.",
       "template": "letter",
       "theme": "friendship and loyalty"
+    },
+    {
+      "num": 64,
+      "date": "2026-12-09",
+      "arc_title": "gratitude and slowing down",
+      "part": 1,
+      "title": "Quiet Truths About Catching Your Breath",
+      "summary": "Episode 64 explores the trap of constant rushing and reframes rest not as a reward, but as a natural right. Hooked by spending the day rushing toward a future that isn't here yet, and anchored by the truth that slowing down is not falling behind, but catching up to your own life.",
+      "template": "truths",
+      "theme": "gratitude and slowing down"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "wheat stalks soft focus",
-      "pale pink clouds",
-      "sheer curtains window light",
-      "light mist forest sunbeams",
-      "steaming tea cup morning sun",
-      "olive grove sunlight",
-      "vineyard rows sunlight",
-      "sunrise over mountains",
-      "lavender field sunset",
-      "sparkling sunlit water"
-    ],
     [
       "layered clouds soft light",
       "bare branches soft sunrise",
@@ -760,6 +758,18 @@
       "lemon tree sunlight",
       "rainbow over green field",
       "cosmos flowers sunset"
+    ],
+    [
+      "white hydrangea flowers",
+      "soft sand dunes light",
+      "pale peonies",
+      "white daisies meadow",
+      "folded blanket window light",
+      "palm leaves sunlight",
+      "mountain lake sunrise",
+      "sunrise lake reflection",
+      "golden reeds lake",
+      "hay bales golden hour"
     ]
   ]
 }
