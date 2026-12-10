@@ -639,23 +639,20 @@
       "summary": "Episode 64 explores the trap of constant rushing and reframes rest not as a reward, but as a natural right. Hooked by spending the day rushing toward a future that isn't here yet, and anchored by the truth that slowing down is not falling behind, but catching up to your own life.",
       "template": "truths",
       "theme": "gratitude and slowing down"
+    },
+    {
+      "num": 65,
+      "date": "2026-12-10",
+      "arc_title": "ambition and purpose (professional growth, said warmly)",
+      "part": 1,
+      "title": "Dear You Who Is Tired of Chasing the Next Milestone",
+      "summary": "Episode 65 is a warm letter addressing professional ambition, burnout, and the trap of tying self-worth to productivity. Anchored by the insight that true purpose grows in steady spaces where you allow yourself to be enough right now.",
+      "template": "letter",
+      "theme": "ambition and purpose (professional growth, said warmly)"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "layered clouds soft light",
-      "bare branches soft sunrise",
-      "pale sky at dawn",
-      "dried grass soft light",
-      "sunflower field",
-      "lush green valley",
-      "pink magnolia tree",
-      "tulip field",
-      "sunflower close up",
-      "golden reeds lake",
-      "glowing sunset beach"
-    ],
     [
       "gentle morning haze valley",
       "calm shoreline morning",
@@ -770,6 +767,20 @@
       "sunrise lake reflection",
       "golden reeds lake",
       "hay bales golden hour"
+    ],
+    [
+      "seashells on sand morning",
+      "cotton grass field",
+      "layered clouds soft light",
+      "white wildflowers soft light",
+      "autumn leaves sunlight",
+      "cherry blossom branch",
+      "sunlit leaves",
+      "tulip field",
+      "yellow wildflowers",
+      "sunlit dandelion",
+      "golden wheat field",
+      "warm sunbeams through trees"
     ]
   ]
 }
