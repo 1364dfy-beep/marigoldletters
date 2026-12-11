@@ -649,20 +649,20 @@
       "summary": "Episode 65 is a warm letter addressing professional ambition, burnout, and the trap of tying self-worth to productivity. Anchored by the insight that true purpose grows in steady spaces where you allow yourself to be enough right now.",
       "template": "letter",
       "theme": "ambition and purpose (professional growth, said warmly)"
+    },
+    {
+      "num": 66,
+      "date": "2026-12-11",
+      "arc_title": "what real, steady love looks like",
+      "part": 1,
+      "title": "The Morning the Glass Shattered",
+      "summary": "Episode 66 is a first-person micro-story about unlearning old trauma responses in a relationship, anchored by the insight that real, steady love is the absence of fear where chaos used to live.",
+      "template": "story",
+      "theme": "what real, steady love looks like"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "gentle morning haze valley",
-      "calm shoreline morning",
-      "pale peonies",
-      "folded blanket window light",
-      "fern forest sunlight",
-      "cherry blossom branch",
-      "orange sky sunset clouds",
-      "sunset over ocean"
-    ],
     [
       "soft fog over hills",
       "dandelion seeds soft light",
@@ -781,6 +781,18 @@
       "sunlit dandelion",
       "golden wheat field",
       "warm sunbeams through trees"
+    ],
+    [
+      "soft fog over hills",
+      "calm shoreline morning",
+      "quiet misty lake",
+      "white feather soft light",
+      "sunlit forest path",
+      "green meadow sunlight",
+      "wildflower meadow",
+      "sunset over ocean",
+      "golden autumn trees",
+      "orange flowers sunlight"
     ]
   ]
 }
