@@ -659,23 +659,20 @@
       "summary": "Episode 66 is a first-person micro-story about unlearning old trauma responses in a relationship, anchored by the insight that real, steady love is the absence of fear where chaos used to live.",
       "template": "story",
       "theme": "what real, steady love looks like"
+    },
+    {
+      "num": 67,
+      "date": "2026-12-12",
+      "arc_title": "kindness and respect in relationships",
+      "part": 1,
+      "title": "Dear You Who Wonders If Kindness Is a Weakness",
+      "summary": "Episode 67 is a warm letter addressing the quiet strength of kindness and respect in relationships, anchored by the truth that kindness is not a weakness but the solid ground you stand upon.",
+      "template": "letter",
+      "theme": "kindness and respect in relationships"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "soft fog over hills",
-      "dandelion seeds soft light",
-      "soft pink magnolia",
-      "white hydrangea flowers",
-      "butterfly on flower",
-      "rose garden morning",
-      "autumn leaves sunlight",
-      "wildflower meadow",
-      "golden clouds sunrise",
-      "amber leaves backlit",
-      "lemon tree sunlight"
-    ],
     [
       "wheat stalks soft focus",
       "quiet beach at dawn",
@@ -793,6 +790,20 @@
       "sunset over ocean",
       "golden autumn trees",
       "orange flowers sunlight"
+    ],
+    [
+      "bare branches soft sunrise",
+      "pale pink clouds",
+      "morning mist over field",
+      "wheat stalks soft focus",
+      "pink magnolia tree",
+      "ocean waves sunlit",
+      "butterfly on flower",
+      "stone path garden sunlight",
+      "golden hills sunset",
+      "amber leaves backlit",
+      "glowing sunset beach",
+      "golden clouds sunrise"
     ]
   ]
 }
