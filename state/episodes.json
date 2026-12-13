@@ -669,23 +669,20 @@
       "summary": "Episode 67 is a warm letter addressing the quiet strength of kindness and respect in relationships, anchored by the truth that kindness is not a weakness but the solid ground you stand upon.",
       "template": "letter",
       "theme": "kindness and respect in relationships"
+    },
+    {
+      "num": 68,
+      "date": "2026-12-13",
+      "arc_title": "healing after heartbreak",
+      "part": 1,
+      "title": "Seven Quiet Signs You Are Rebuilding After Heartbreak",
+      "summary": "Episode 68 lists seven quiet everyday signs of healing after heartbreak, anchored by the truth that recovery is found in ordinary afternoons where you forget to miss them.",
+      "template": "signs",
+      "theme": "healing after heartbreak"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "wheat stalks soft focus",
-      "quiet beach at dawn",
-      "pale pink clouds",
-      "light mist forest sunbeams",
-      "vineyard rows sunlight",
-      "olive grove sunlight",
-      "steaming tea cup morning sun",
-      "coastal cliffs sunlight",
-      "yellow wildflowers",
-      "sunrise lake reflection",
-      "sunrise over mountains"
-    ],
     [
       "cotton grass field",
       "pale sky at dawn",
@@ -804,6 +801,18 @@
       "amber leaves backlit",
       "glowing sunset beach",
       "golden clouds sunrise"
+    ],
+    [
+      "quiet beach at dawn",
+      "pale peonies",
+      "soft sand dunes light",
+      "light mist forest sunbeams",
+      "rolling green hills",
+      "lush green valley",
+      "calm lake morning",
+      "honey colored light field",
+      "golden hour meadow",
+      "sunflower close up"
     ]
   ]
 }
