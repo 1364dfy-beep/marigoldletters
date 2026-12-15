@@ -679,24 +679,20 @@
       "summary": "Episode 68 lists seven quiet everyday signs of healing after heartbreak, anchored by the truth that recovery is found in ordinary afternoons where you forget to miss them.",
       "template": "signs",
       "theme": "healing after heartbreak"
+    },
+    {
+      "num": 69,
+      "date": "2026-12-15",
+      "arc_title": "gratitude and slowing down",
+      "part": 1,
+      "title": "Dear You Who Forgot How to Taste Your Morning Coffee",
+      "summary": "Episode 69 is an emotional letter addressing chronic rushing and the trap of tying self-worth to productivity. Anchored by the truth that gratitude is simply noticing the air is warm enough to hold you while you slow down.",
+      "template": "letter",
+      "theme": "gratitude and slowing down"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "cotton grass field",
-      "pale sky at dawn",
-      "dried grass soft light",
-      "white feather soft light",
-      "sunlit forest path",
-      "stone path garden sunlight",
-      "tulip field",
-      "daffodils field",
-      "glowing sunset beach",
-      "sunlit dandelion",
-      "honey colored light field",
-      "cosmos flowers sunset"
-    ],
     [
       "layered clouds soft light",
       "calm shoreline morning",
@@ -813,6 +809,19 @@
       "honey colored light field",
       "golden hour meadow",
       "sunflower close up"
+    ],
+    [
+      "lavender field haze",
+      "dried grass soft light",
+      "white hydrangea flowers",
+      "layered clouds soft light",
+      "steaming tea cup morning sun",
+      "bird on branch sunrise",
+      "sunlit leaves",
+      "vineyard rows sunlight",
+      "sunset behind palm leaves",
+      "golden wheat field",
+      "sunlit dandelion"
     ]
   ]
 }
