@@ -689,23 +689,20 @@
       "summary": "Episode 69 is an emotional letter addressing chronic rushing and the trap of tying self-worth to productivity. Anchored by the truth that gratitude is simply noticing the air is warm enough to hold you while you slow down.",
       "template": "letter",
       "theme": "gratitude and slowing down"
+    },
+    {
+      "num": 70,
+      "date": "2026-12-16",
+      "arc_title": "integrity and character when nobody is watching",
+      "part": 1,
+      "title": "Quiet Truths About Integrity When Nobody Is Watching",
+      "summary": "Episode 70 explores integrity and character when nobody is watching. Hooked by the lack of medals for private good deeds, it is anchored by the truth that integrity is the art of being proud of yourself in the dark.",
+      "template": "truths",
+      "theme": "integrity and character when nobody is watching"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "layered clouds soft light",
-      "calm shoreline morning",
-      "pastel sunrise sky",
-      "frosted leaves sunrise",
-      "lush green valley",
-      "green meadow sunlight",
-      "mountain lake sunrise",
-      "sunflower field",
-      "golden reeds lake",
-      "golden sunlight forest",
-      "sunflower close up"
-    ],
     [
       "still pond reflection",
       "dandelion seeds soft light",
@@ -822,6 +819,20 @@
       "sunset behind palm leaves",
       "golden wheat field",
       "sunlit dandelion"
+    ],
+    [
+      "soft pink magnolia",
+      "gentle morning haze valley",
+      "calm shoreline morning",
+      "dew on grass",
+      "fern forest sunlight",
+      "wildflower meadow",
+      "palm leaves sunlight",
+      "poppy field",
+      "sparkling sunlit water",
+      "sunset over ocean",
+      "golden sunlight forest",
+      "warm sunbeams through trees"
     ]
   ]
 }
