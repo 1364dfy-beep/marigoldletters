@@ -699,23 +699,20 @@
       "summary": "Episode 70 explores integrity and character when nobody is watching. Hooked by the lack of medals for private good deeds, it is anchored by the truth that integrity is the art of being proud of yourself in the dark.",
       "template": "truths",
       "theme": "integrity and character when nobody is watching"
+    },
+    {
+      "num": 71,
+      "date": "2026-12-17",
+      "arc_title": "friendship and loyalty",
+      "part": 1,
+      "title": "Dear You Who Remembers Every Birthday",
+      "summary": "Episode 71 is an emotional letter addressing the imbalance of being the one who always checks on others while going unnoticed. Hooked by remembering every birthday, it is anchored by the truth that real loyalty does not leave you exhausted after a simple conversation.",
+      "template": "letter",
+      "theme": "friendship and loyalty"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "still pond reflection",
-      "dandelion seeds soft light",
-      "dew on grass",
-      "soft fog over hills",
-      "sunlit leaves",
-      "rolling green hills",
-      "autumn leaves sunlight",
-      "rose garden morning",
-      "warm sunbeams through trees",
-      "amber leaves backlit",
-      "golden wheat field"
-    ],
     [
       "quiet beach at dawn",
       "light mist forest sunbeams",
@@ -833,6 +830,19 @@
       "sunset over ocean",
       "golden sunlight forest",
       "warm sunbeams through trees"
+    ],
+    [
+      "white wildflowers soft light",
+      "seashells on sand morning",
+      "soft fog over hills",
+      "pale pink clouds",
+      "rose garden morning",
+      "coastal cliffs sunlight",
+      "pink peony close up",
+      "ocean waves sunlit",
+      "rainbow over green field",
+      "orange flowers sunlight",
+      "amber leaves backlit"
     ]
   ]
 }
