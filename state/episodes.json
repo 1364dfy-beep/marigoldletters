@@ -709,24 +709,20 @@
       "summary": "Episode 71 is an emotional letter addressing the imbalance of being the one who always checks on others while going unnoticed. Hooked by remembering every birthday, it is anchored by the truth that real loyalty does not leave you exhausted after a simple conversation.",
       "template": "letter",
       "theme": "friendship and loyalty"
+    },
+    {
+      "num": 72,
+      "date": "2026-12-18",
+      "arc_title": "what real, steady love looks like",
+      "part": 1,
+      "title": "The Weight of a Spare Key",
+      "summary": "Episode 72 is a first-person micro-story about unlearning performance in relationships, anchored by the truth that real love is the absence of rehearsing what you are going to say next.",
+      "template": "story",
+      "theme": "what real, steady love looks like"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "quiet beach at dawn",
-      "light mist forest sunbeams",
-      "morning mist over field",
-      "bare branches soft sunrise",
-      "poppy field",
-      "ocean waves sunlit",
-      "vineyard rows sunlight",
-      "steaming tea cup morning sun",
-      "sparkling sunlit water",
-      "sunset over ocean",
-      "golden clouds sunrise",
-      "golden hour meadow"
-    ],
     [
       "wheat stalks soft focus",
       "pale sky at dawn",
@@ -843,6 +839,19 @@
       "rainbow over green field",
       "orange flowers sunlight",
       "amber leaves backlit"
+    ],
+    [
+      "pale peonies",
+      "still pond reflection",
+      "white daisies meadow",
+      "light mist forest sunbeams",
+      "stone path garden sunlight",
+      "daffodils field",
+      "mountain lake sunrise",
+      "pink magnolia tree",
+      "sunrise lake reflection",
+      "sunflower close up",
+      "golden clouds sunrise"
     ]
   ]
 }
