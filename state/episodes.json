@@ -719,23 +719,20 @@
       "summary": "Episode 72 is a first-person micro-story about unlearning performance in relationships, anchored by the truth that real love is the absence of rehearsing what you are going to say next.",
       "template": "story",
       "theme": "what real, steady love looks like"
+    },
+    {
+      "num": 73,
+      "date": "2026-12-19",
+      "arc_title": "kindness and respect in relationships",
+      "part": 1,
+      "title": "Dear You Who Keeps Apologizing for Taking Up Space",
+      "summary": "Episode 73 is a warm letter addressing the habit of shrinking oneself to keep the peace. Anchored by the truth that you do not have to shrink yourself to prove you are worthy of being treated well.",
+      "template": "letter",
+      "theme": "kindness and respect in relationships"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "wheat stalks soft focus",
-      "pale sky at dawn",
-      "dried grass soft light",
-      "soft pink magnolia",
-      "bird on branch sunrise",
-      "butterfly on flower",
-      "olive grove sunlight",
-      "pink peony close up",
-      "lemon tree sunlight",
-      "rainbow over green field",
-      "cosmos flowers sunset"
-    ],
     [
       "white hydrangea flowers",
       "soft sand dunes light",
@@ -852,6 +849,20 @@
       "sunrise lake reflection",
       "sunflower close up",
       "golden clouds sunrise"
+    ],
+    [
+      "bare branches soft sunrise",
+      "quiet misty lake",
+      "white hydrangea flowers",
+      "quiet beach at dawn",
+      "vineyard rows sunlight",
+      "lush green valley",
+      "autumn leaves sunlight",
+      "butterfly on flower",
+      "glowing sunset beach",
+      "yellow wildflowers",
+      "golden hills sunset",
+      "honey colored light field"
     ]
   ]
 }
