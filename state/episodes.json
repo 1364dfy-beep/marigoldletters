@@ -729,22 +729,20 @@
       "summary": "Episode 73 is a warm letter addressing the habit of shrinking oneself to keep the peace. Anchored by the truth that you do not have to shrink yourself to prove you are worthy of being treated well.",
       "template": "letter",
       "theme": "kindness and respect in relationships"
+    },
+    {
+      "num": 74,
+      "date": "2026-12-20",
+      "arc_title": "ambition and purpose (professional growth, said warmly)",
+      "part": 1,
+      "title": "Five Quiet Signs Your Ambition Is Changing",
+      "summary": "Episode 74 lists five quiet everyday signs of a healthy, sustainable relationship with ambition and purpose. Anchored by the truth that success should feel like arriving home to yourself, not running away from who you are.",
+      "template": "signs",
+      "theme": "ambition and purpose (professional growth, said warmly)"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "white hydrangea flowers",
-      "soft sand dunes light",
-      "pale peonies",
-      "white daisies meadow",
-      "folded blanket window light",
-      "palm leaves sunlight",
-      "mountain lake sunrise",
-      "sunrise lake reflection",
-      "golden reeds lake",
-      "hay bales golden hour"
-    ],
     [
       "seashells on sand morning",
       "cotton grass field",
@@ -863,6 +861,19 @@
       "yellow wildflowers",
       "golden hills sunset",
       "honey colored light field"
+    ],
+    [
+      "sheer curtains window light",
+      "dandelion seeds soft light",
+      "layered clouds soft light",
+      "wheat stalks soft focus",
+      "palm leaves sunlight",
+      "olive grove sunlight",
+      "green meadow sunlight",
+      "sunlit leaves",
+      "golden hour meadow",
+      "hay bales golden hour",
+      "sunlit dandelion"
     ]
   ]
 }
