@@ -739,24 +739,20 @@
       "summary": "Episode 74 lists five quiet everyday signs of a healthy, sustainable relationship with ambition and purpose. Anchored by the truth that success should feel like arriving home to yourself, not running away from who you are.",
       "template": "signs",
       "theme": "ambition and purpose (professional growth, said warmly)"
+    },
+    {
+      "num": 75,
+      "date": "2026-12-21",
+      "arc_title": "gratitude and slowing down",
+      "part": 1,
+      "title": "Dear You Who Has Been Running on Empty",
+      "summary": "Episode 75 is an emotional letter addressing chronic exhaustion and the belief that rest must be earned. Hooked by checking in with your tense shoulders, it is anchored by the truth that you are allowed to be tired without proving your worth first.",
+      "template": "letter",
+      "theme": "gratitude and slowing down"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "seashells on sand morning",
-      "cotton grass field",
-      "layered clouds soft light",
-      "white wildflowers soft light",
-      "autumn leaves sunlight",
-      "cherry blossom branch",
-      "sunlit leaves",
-      "tulip field",
-      "yellow wildflowers",
-      "sunlit dandelion",
-      "golden wheat field",
-      "warm sunbeams through trees"
-    ],
     [
       "soft fog over hills",
       "calm shoreline morning",
@@ -874,6 +870,20 @@
       "golden hour meadow",
       "hay bales golden hour",
       "sunlit dandelion"
+    ],
+    [
+      "morning mist over field",
+      "gentle morning haze valley",
+      "white feather soft light",
+      "pastel sunrise sky",
+      "ocean waves sunlit",
+      "cherry blossom branch",
+      "calm lake morning",
+      "sunflower field",
+      "rainbow over green field",
+      "orange sky sunset clouds",
+      "amber leaves backlit",
+      "sunrise over mountains"
     ]
   ]
 }
