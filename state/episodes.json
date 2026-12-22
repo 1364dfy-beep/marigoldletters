@@ -749,22 +749,20 @@
       "summary": "Episode 75 is an emotional letter addressing chronic exhaustion and the belief that rest must be earned. Hooked by checking in with your tense shoulders, it is anchored by the truth that you are allowed to be tired without proving your worth first.",
       "template": "letter",
       "theme": "gratitude and slowing down"
+    },
+    {
+      "num": 76,
+      "date": "2026-12-22",
+      "arc_title": "self-worth and self-love",
+      "part": 1,
+      "title": "Quiet Truths About the Weight You Did Not Have to Carry",
+      "summary": "Episode 76 shares warm hard truths about self-worth and self-love, moving from the habit of endurance to the realization that you must treat yourself like someone you plan to keep forever.",
+      "template": "truths",
+      "theme": "self-worth and self-love"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "soft fog over hills",
-      "calm shoreline morning",
-      "quiet misty lake",
-      "white feather soft light",
-      "sunlit forest path",
-      "green meadow sunlight",
-      "wildflower meadow",
-      "sunset over ocean",
-      "golden autumn trees",
-      "orange flowers sunlight"
-    ],
     [
       "bare branches soft sunrise",
       "pale pink clouds",
@@ -884,6 +882,20 @@
       "orange sky sunset clouds",
       "amber leaves backlit",
       "sunrise over mountains"
+    ],
+    [
+      "lavender field haze",
+      "soft sand dunes light",
+      "pale sky at dawn",
+      "dew on grass",
+      "pink magnolia tree",
+      "mountain lake sunrise",
+      "stone path garden sunlight",
+      "tulip field",
+      "sunflower close up",
+      "orange flowers sunlight",
+      "lavender field sunset",
+      "golden reeds lake"
     ]
   ]
 }
