@@ -759,24 +759,20 @@
       "summary": "Episode 76 shares warm hard truths about self-worth and self-love, moving from the habit of endurance to the realization that you must treat yourself like someone you plan to keep forever.",
       "template": "truths",
       "theme": "self-worth and self-love"
+    },
+    {
+      "num": 77,
+      "date": "2026-12-23",
+      "arc_title": "what real, steady love looks like",
+      "part": 1,
+      "title": "Dear You Who Is Still Waiting for the Other Shoe to Drop",
+      "summary": "Episode 77 is a letter to someone waiting for the other shoe to drop in relationships. Hooked by flinching at mistakes, it is anchored by the truth that real love is the quiet confidence that nobody is packing bags while you sleep.",
+      "template": "letter",
+      "theme": "what real, steady love looks like"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "bare branches soft sunrise",
-      "pale pink clouds",
-      "morning mist over field",
-      "wheat stalks soft focus",
-      "pink magnolia tree",
-      "ocean waves sunlit",
-      "butterfly on flower",
-      "stone path garden sunlight",
-      "golden hills sunset",
-      "amber leaves backlit",
-      "glowing sunset beach",
-      "golden clouds sunrise"
-    ],
     [
       "quiet beach at dawn",
       "pale peonies",
@@ -896,6 +892,19 @@
       "orange flowers sunlight",
       "lavender field sunset",
       "golden reeds lake"
+    ],
+    [
+      "frosted leaves sunrise",
+      "dried grass soft light",
+      "white wildflowers soft light",
+      "seashells on sand morning",
+      "daffodils field",
+      "folded blanket window light",
+      "autumn leaves sunlight",
+      "bird on branch sunrise",
+      "glowing sunset beach",
+      "honey colored light field",
+      "sparkling sunlit water"
     ]
   ]
 }
