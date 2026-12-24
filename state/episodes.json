@@ -769,22 +769,20 @@
       "summary": "Episode 77 is a letter to someone waiting for the other shoe to drop in relationships. Hooked by flinching at mistakes, it is anchored by the truth that real love is the quiet confidence that nobody is packing bags while you sleep.",
       "template": "letter",
       "theme": "what real, steady love looks like"
+    },
+    {
+      "num": 78,
+      "date": "2026-12-24",
+      "arc_title": "integrity and character when nobody is watching",
+      "part": 1,
+      "title": "The Extra Dollar Left Behind",
+      "summary": "Episode 78 is a first-person micro-story about returning a forgotten ten-dollar bill at a thrift shop. Hooked by the money left under a tray, it is anchored by the quotable truth that character is keeping your promises to yourself when the room is entirely empty.",
+      "template": "story",
+      "theme": "integrity and character when nobody is watching"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "quiet beach at dawn",
-      "pale peonies",
-      "soft sand dunes light",
-      "light mist forest sunbeams",
-      "rolling green hills",
-      "lush green valley",
-      "calm lake morning",
-      "honey colored light field",
-      "golden hour meadow",
-      "sunflower close up"
-    ],
     [
       "lavender field haze",
       "dried grass soft light",
@@ -905,6 +903,19 @@
       "glowing sunset beach",
       "honey colored light field",
       "sparkling sunlit water"
+    ],
+    [
+      "bare branches soft sunrise",
+      "wheat stalks soft focus",
+      "white hydrangea flowers",
+      "cotton grass field",
+      "sunlit leaves",
+      "fern forest sunlight",
+      "butterfly on flower",
+      "wildflower meadow",
+      "golden clouds sunrise",
+      "sunset over ocean",
+      "golden hills sunset"
     ]
   ]
 }
