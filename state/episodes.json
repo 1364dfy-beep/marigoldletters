@@ -779,23 +779,20 @@
       "summary": "Episode 78 is a first-person micro-story about returning a forgotten ten-dollar bill at a thrift shop. Hooked by the money left under a tray, it is anchored by the quotable truth that character is keeping your promises to yourself when the room is entirely empty.",
       "template": "story",
       "theme": "integrity and character when nobody is watching"
+    },
+    {
+      "num": 79,
+      "date": "2026-12-25",
+      "arc_title": "ambition and purpose (professional growth, said warmly)",
+      "part": 1,
+      "title": "Dear You Who Is Tired of Chasing Titles",
+      "summary": "Episode 79 is a warm letter addressing work fatigue and the urge to tie self-worth to professional titles. Hooked by measuring worth through promotions, it anchors on the truth that success should feel like coming home to your own integrity rather than running away from who you are.",
+      "template": "letter",
+      "theme": "ambition and purpose (professional growth, said warmly)"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "lavender field haze",
-      "dried grass soft light",
-      "white hydrangea flowers",
-      "layered clouds soft light",
-      "steaming tea cup morning sun",
-      "bird on branch sunrise",
-      "sunlit leaves",
-      "vineyard rows sunlight",
-      "sunset behind palm leaves",
-      "golden wheat field",
-      "sunlit dandelion"
-    ],
     [
       "soft pink magnolia",
       "gentle morning haze valley",
@@ -916,6 +913,19 @@
       "golden clouds sunrise",
       "sunset over ocean",
       "golden hills sunset"
+    ],
+    [
+      "soft fog over hills",
+      "quiet beach at dawn",
+      "pale pink clouds",
+      "soft pink magnolia",
+      "calm lake morning",
+      "coastal cliffs sunlight",
+      "olive grove sunlight",
+      "pink peony close up",
+      "sunrise lake reflection",
+      "lemon tree sunlight",
+      "rainbow over green field"
     ]
   ]
 }
