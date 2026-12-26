@@ -789,24 +789,20 @@
       "summary": "Episode 79 is a warm letter addressing work fatigue and the urge to tie self-worth to professional titles. Hooked by measuring worth through promotions, it anchors on the truth that success should feel like coming home to your own integrity rather than running away from who you are.",
       "template": "letter",
       "theme": "ambition and purpose (professional growth, said warmly)"
+    },
+    {
+      "num": 80,
+      "date": "2026-12-26",
+      "arc_title": "healing after heartbreak",
+      "part": 1,
+      "title": "Five Quiet Signs You Are Slowly Healing After Heartbreak",
+      "summary": "Episode 80 lists five quiet everyday signs of healing after heartbreak, anchored by the truth that healing is the day you realize you forgot to check for them.",
+      "template": "signs",
+      "theme": "healing after heartbreak"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "soft pink magnolia",
-      "gentle morning haze valley",
-      "calm shoreline morning",
-      "dew on grass",
-      "fern forest sunlight",
-      "wildflower meadow",
-      "palm leaves sunlight",
-      "poppy field",
-      "sparkling sunlit water",
-      "sunset over ocean",
-      "golden sunlight forest",
-      "warm sunbeams through trees"
-    ],
     [
       "white wildflowers soft light",
       "seashells on sand morning",
@@ -926,6 +922,19 @@
       "sunrise lake reflection",
       "lemon tree sunlight",
       "rainbow over green field"
+    ],
+    [
+      "layered clouds soft light",
+      "white feather soft light",
+      "pale sky at dawn",
+      "morning mist over field",
+      "pink magnolia tree",
+      "tulip field",
+      "cherry blossom branch",
+      "green meadow sunlight",
+      "orange flowers sunlight",
+      "tulips golden light",
+      "hay bales golden hour"
     ]
   ]
 }
