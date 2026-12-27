@@ -799,23 +799,20 @@
       "summary": "Episode 80 lists five quiet everyday signs of healing after heartbreak, anchored by the truth that healing is the day you realize you forgot to check for them.",
       "template": "signs",
       "theme": "healing after heartbreak"
+    },
+    {
+      "num": 81,
+      "date": "2026-12-27",
+      "arc_title": "friendship and loyalty",
+      "part": 1,
+      "title": "Dear You Who Is Learning How to Be Chosen Without Performance",
+      "summary": "Episode 81 is a warm letter addressing the fear of not being chosen and the exhaustion of performing for friendship. Anchored by the truth that real friendship does not require you to shrink, it moves from the pain of conditional loyalty to the calm relief of being loved for who you truly are.",
+      "template": "letter",
+      "theme": "friendship and loyalty"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "white wildflowers soft light",
-      "seashells on sand morning",
-      "soft fog over hills",
-      "pale pink clouds",
-      "rose garden morning",
-      "coastal cliffs sunlight",
-      "pink peony close up",
-      "ocean waves sunlit",
-      "rainbow over green field",
-      "orange flowers sunlight",
-      "amber leaves backlit"
-    ],
     [
       "pale peonies",
       "still pond reflection",
@@ -935,6 +932,19 @@
       "orange flowers sunlight",
       "tulips golden light",
       "hay bales golden hour"
+    ],
+    [
+      "dried grass soft light",
+      "pale peonies",
+      "sheer curtains window light",
+      "still pond reflection",
+      "sunflower field",
+      "ocean waves sunlit",
+      "sunlit forest path",
+      "folded blanket window light",
+      "lavender field sunset",
+      "marigold flowers",
+      "sunflower close up"
     ]
   ]
 }
