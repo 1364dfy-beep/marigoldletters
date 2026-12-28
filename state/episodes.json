@@ -809,23 +809,20 @@
       "summary": "Episode 81 is a warm letter addressing the fear of not being chosen and the exhaustion of performing for friendship. Anchored by the truth that real friendship does not require you to shrink, it moves from the pain of conditional loyalty to the calm relief of being loved for who you truly are.",
       "template": "letter",
       "theme": "friendship and loyalty"
+    },
+    {
+      "num": 82,
+      "date": "2026-12-28",
+      "arc_title": "kindness and respect in relationships",
+      "part": 1,
+      "title": "Quiet Truths About Kindness and Respect in Relationships",
+      "summary": "Episode 82 explores warm hard truths about kindness and respect in relationships. Anchored by the truth that respect is the soil where love grows without fear, it moves from keeping score to finding a partnership that feels like exhaling.",
+      "template": "truths",
+      "theme": "kindness and respect in relationships"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "pale peonies",
-      "still pond reflection",
-      "white daisies meadow",
-      "light mist forest sunbeams",
-      "stone path garden sunlight",
-      "daffodils field",
-      "mountain lake sunrise",
-      "pink magnolia tree",
-      "sunrise lake reflection",
-      "sunflower close up",
-      "golden clouds sunrise"
-    ],
     [
       "bare branches soft sunrise",
       "quiet misty lake",
@@ -945,6 +942,18 @@
       "lavender field sunset",
       "marigold flowers",
       "sunflower close up"
+    ],
+    [
+      "dandelion seeds soft light",
+      "bare branches soft sunrise",
+      "quiet misty lake",
+      "cotton grass field",
+      "rose garden morning",
+      "wildflower meadow",
+      "steaming tea cup morning sun",
+      "orange sky sunset clouds",
+      "cosmos flowers sunset",
+      "golden hour meadow"
     ]
   ]
 }
