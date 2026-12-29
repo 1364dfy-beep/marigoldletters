@@ -819,24 +819,20 @@
       "summary": "Episode 82 explores warm hard truths about kindness and respect in relationships. Anchored by the truth that respect is the soil where love grows without fear, it moves from keeping score to finding a partnership that feels like exhaling.",
       "template": "truths",
       "theme": "kindness and respect in relationships"
+    },
+    {
+      "num": 83,
+      "date": "2026-12-29",
+      "arc_title": "integrity and character when nobody is watching",
+      "part": 1,
+      "title": "Dear You Who Keeps Your Promises in the Dark",
+      "summary": "Episode 83 is a warm letter addressing integrity and character when nobody is watching. Hooked by doing the right thing with a closed door, it anchors on the truth that integrity is respecting yourself when there is no reward waiting.",
+      "template": "letter",
+      "theme": "integrity and character when nobody is watching"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "bare branches soft sunrise",
-      "quiet misty lake",
-      "white hydrangea flowers",
-      "quiet beach at dawn",
-      "vineyard rows sunlight",
-      "lush green valley",
-      "autumn leaves sunlight",
-      "butterfly on flower",
-      "glowing sunset beach",
-      "yellow wildflowers",
-      "golden hills sunset",
-      "honey colored light field"
-    ],
     [
       "sheer curtains window light",
       "dandelion seeds soft light",
@@ -954,6 +950,20 @@
       "orange sky sunset clouds",
       "cosmos flowers sunset",
       "golden hour meadow"
+    ],
+    [
+      "dew on grass",
+      "soft fog over hills",
+      "pale pink clouds",
+      "pastel sunrise sky",
+      "vineyard rows sunlight",
+      "fern forest sunlight",
+      "mountain lake sunrise",
+      "calm lake morning",
+      "lemon tree sunlight",
+      "sunset over ocean",
+      "glowing sunset beach",
+      "golden reeds lake"
     ]
   ]
 }
