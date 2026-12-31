@@ -839,24 +839,20 @@
       "summary": "A first-person micro-story about waking up to the beauty of a slower life. Anchored by the quote that slowing down is not falling behind, but inhabiting the life you are in.",
       "template": "story",
       "theme": "gratitude and slowing down"
+    },
+    {
+      "num": 85,
+      "date": "2026-12-31",
+      "arc_title": "what real, steady love looks like",
+      "part": 1,
+      "title": "Dear You Who Wonders What Steady Love Looks Like",
+      "summary": "Episode 85 is a warm letter addressing the transition from hyper-vigilant dating to trusting steady, unconditional love. Anchored by the truth that real love is realizing you no longer have to audition to be welcomed.",
+      "template": "letter",
+      "theme": "what real, steady love looks like"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "morning mist over field",
-      "gentle morning haze valley",
-      "white feather soft light",
-      "pastel sunrise sky",
-      "ocean waves sunlit",
-      "cherry blossom branch",
-      "calm lake morning",
-      "sunflower field",
-      "rainbow over green field",
-      "orange sky sunset clouds",
-      "amber leaves backlit",
-      "sunrise over mountains"
-    ],
     [
       "lavender field haze",
       "soft sand dunes light",
@@ -975,6 +971,20 @@
       "golden autumn trees",
       "yellow wildflowers",
       "sunrise lake reflection"
+    ],
+    [
+      "layered clouds soft light",
+      "light mist forest sunbeams",
+      "frosted leaves sunrise",
+      "dried grass soft light",
+      "stone path garden sunlight",
+      "ocean waves sunlit",
+      "folded blanket window light",
+      "daffodils field",
+      "sparkling sunlit water",
+      "honey colored light field",
+      "rainbow over green field",
+      "golden hills sunset"
     ]
   ]
 }
