@@ -829,23 +829,20 @@
       "summary": "Episode 83 is a warm letter addressing integrity and character when nobody is watching. Hooked by doing the right thing with a closed door, it anchors on the truth that integrity is respecting yourself when there is no reward waiting.",
       "template": "letter",
       "theme": "integrity and character when nobody is watching"
+    },
+    {
+      "num": 84,
+      "date": "2026-12-31",
+      "arc_title": "gratitude and slowing down",
+      "part": 1,
+      "title": "The Morning I Stopped Rushing",
+      "summary": "A first-person micro-story about waking up to the beauty of a slower life. Anchored by the quote that slowing down is not falling behind, but inhabiting the life you are in.",
+      "template": "story",
+      "theme": "gratitude and slowing down"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "sheer curtains window light",
-      "dandelion seeds soft light",
-      "layered clouds soft light",
-      "wheat stalks soft focus",
-      "palm leaves sunlight",
-      "olive grove sunlight",
-      "green meadow sunlight",
-      "sunlit leaves",
-      "golden hour meadow",
-      "hay bales golden hour",
-      "sunlit dandelion"
-    ],
     [
       "morning mist over field",
       "gentle morning haze valley",
@@ -964,6 +961,20 @@
       "sunset over ocean",
       "glowing sunset beach",
       "golden reeds lake"
+    ],
+    [
+      "gentle morning haze valley",
+      "white daisies meadow",
+      "wheat stalks soft focus",
+      "soft pink magnolia",
+      "olive grove sunlight",
+      "rolling green hills",
+      "autumn leaves sunlight",
+      "poppy field",
+      "golden wheat field",
+      "golden autumn trees",
+      "yellow wildflowers",
+      "sunrise lake reflection"
     ]
   ]
 }
