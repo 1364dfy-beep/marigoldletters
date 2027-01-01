@@ -849,24 +849,20 @@
       "summary": "Episode 85 is a warm letter addressing the transition from hyper-vigilant dating to trusting steady, unconditional love. Anchored by the truth that real love is realizing you no longer have to audition to be welcomed.",
       "template": "letter",
       "theme": "what real, steady love looks like"
+    },
+    {
+      "num": 86,
+      "date": "2027-01-01",
+      "arc_title": "friendship and loyalty",
+      "part": 1,
+      "title": "Four Quiet Signs of Real Friendship",
+      "summary": "Episode 86 shares four quiet, everyday signs of real friendship and loyalty, anchored by the truth that true friendship is a soft place to land when the world demands you run.",
+      "template": "signs",
+      "theme": "friendship and loyalty"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "lavender field haze",
-      "soft sand dunes light",
-      "pale sky at dawn",
-      "dew on grass",
-      "pink magnolia tree",
-      "mountain lake sunrise",
-      "stone path garden sunlight",
-      "tulip field",
-      "sunflower close up",
-      "orange flowers sunlight",
-      "lavender field sunset",
-      "golden reeds lake"
-    ],
     [
       "frosted leaves sunrise",
       "dried grass soft light",
@@ -985,6 +981,16 @@
       "honey colored light field",
       "rainbow over green field",
       "golden hills sunset"
+    ],
+    [
+      "morning mist over field",
+      "pale sky at dawn",
+      "seashells on sand morning",
+      "rose garden morning",
+      "wildflower meadow",
+      "coastal cliffs sunlight",
+      "lavender field sunset",
+      "golden sunlight forest"
     ]
   ]
 }
