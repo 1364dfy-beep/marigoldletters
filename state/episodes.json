@@ -859,23 +859,20 @@
       "summary": "Episode 86 shares four quiet, everyday signs of real friendship and loyalty, anchored by the truth that true friendship is a soft place to land when the world demands you run.",
       "template": "signs",
       "theme": "friendship and loyalty"
+    },
+    {
+      "num": 87,
+      "date": "2027-01-02",
+      "arc_title": "ambition and purpose (professional growth, said warmly)",
+      "part": 1,
+      "title": "Dear You Who Measures Your Worth by Your Output",
+      "summary": "Episode 87 is a warm letter addressing professional burnout and tying self-worth to output. Anchored by the truth that true ambition is building a career that honors your peace rather than outrunning your exhaustion.",
+      "template": "letter",
+      "theme": "ambition and purpose (professional growth, said warmly)"
     }
   ],
   "arc": null,
   "photo_history": [
-    [
-      "frosted leaves sunrise",
-      "dried grass soft light",
-      "white wildflowers soft light",
-      "seashells on sand morning",
-      "daffodils field",
-      "folded blanket window light",
-      "autumn leaves sunlight",
-      "bird on branch sunrise",
-      "glowing sunset beach",
-      "honey colored light field",
-      "sparkling sunlit water"
-    ],
     [
       "bare branches soft sunrise",
       "wheat stalks soft focus",
@@ -991,6 +988,20 @@
       "coastal cliffs sunlight",
       "lavender field sunset",
       "golden sunlight forest"
+    ],
+    [
+      "white feather soft light",
+      "quiet misty lake",
+      "quiet beach at dawn",
+      "white wildflowers soft light",
+      "mountain lake sunrise",
+      "fern forest sunlight",
+      "bird on branch sunrise",
+      "sunflower field",
+      "glowing sunset beach",
+      "hay bales golden hour",
+      "cosmos flowers sunset",
+      "sunflower close up"
     ]
   ]
 }
